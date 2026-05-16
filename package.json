@@ -1,0 +1,25 @@
+{
+  "name": "fal-ai-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for fal.ai image and video generation",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "fal-ai-mcp-server": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fal-ai/client": "^1.5.0",
+    "@modelcontextprotocol/sdk": "^1.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.18",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
